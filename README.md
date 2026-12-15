@@ -21,7 +21,14 @@ The project implements Medallion Architecture to transform raw data into structu
 
 ## Project Architecture
 
-AWS S3 → Pre-Bronze → Bronze → Silver → Gold → Analytics Dashboard
+```mermaid
+flowchart LR
+    A[AWS S3] --> B[Pre-Bronze Volumes]
+    B --> C[Bronze Layer]
+    C --> D[Silver Layer]
+    D --> E[Gold Layer]
+    E --> F[Sales Dashboard]
+```
 
 ## Key Features
 
@@ -56,3 +63,7 @@ The Monthly Product Sales Dashboard provides insights into:
 ## Project Outcome
 
 Developed a data engineering solution that transforms raw e-commerce data into business-ready datasets for reporting and analytics.
+
+## Reporting
+<img width="759" height="279" alt="image" src="https://github.com/user-attachments/assets/212d6d4b-43a3-4301-8a4d-453f32b549aa" />
+

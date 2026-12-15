@@ -1,5 +1,5 @@
 # Ecommerce-Data-Engineering-Project
-# End-to-End E-Commerce Data Engineering Project
+
 
 ## Project Overview
 

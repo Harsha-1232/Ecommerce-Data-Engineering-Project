@@ -9,15 +9,13 @@ The project implements Medallion Architecture to transform raw data into structu
 
 ## Technologies Used
 
-- AWS S3
-- Databricks
-- Python
-- PySpark
-- Spark SQL
-- Delta Lake
-- Unity Catalog
-- Databricks Workflows
-- Databricks Dashboards
+![AWS S3](https://img.shields.io/badge/AWS-S3-FF9900?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-0088CC?style=for-the-badge)
+![Unity Catalog](https://img.shields.io/badge/Unity_Catalog-7656B5?style=for-the-badge)
 
 ## Project Architecture
 

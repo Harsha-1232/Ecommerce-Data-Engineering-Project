@@ -1,1 +1,58 @@
 # Ecommerce-Data-Engineering-Project
+# End-to-End E-Commerce Data Engineering Project
+
+## Project Overview
+
+This project demonstrates an end-to-end data engineering solution for processing and analyzing e-commerce sales data using AWS S3, Databricks, PySpark, SQL and Delta Lake.
+
+The project implements Medallion Architecture to transform raw data into structured, analytics-ready datasets.
+
+## Technologies Used
+
+- AWS S3
+- Databricks
+- Python
+- PySpark
+- Spark SQL
+- Delta Lake
+- Unity Catalog
+- Databricks Workflows
+- Databricks Dashboards
+
+## Project Architecture
+
+AWS S3 → Pre-Bronze → Bronze → Silver → Gold → Analytics Dashboard
+
+## Key Features
+
+- Raw data ingestion from AWS S3.
+- Data storage using Databricks Volumes.
+- Data cleaning and transformation using PySpark.
+- Medallion Architecture implementation.
+- Dimension and fact table development.
+- Incremental data loading.
+- Pipeline orchestration using Databricks Workflows.
+- Sales analytics and dashboard visualization.
+
+## Source Datasets
+
+- Brands
+- Category
+- Customers
+- Date
+- Order Items
+- Products
+
+## Business Insights
+
+The Monthly Product Sales Dashboard provides insights into:
+
+- Total net revenue
+- Total units sold
+- Monthly revenue trends
+- Product category performance
+- Monthly order statistics
+
+## Project Outcome
+
+Developed a data engineering solution that transforms raw e-commerce data into business-ready datasets for reporting and analytics.

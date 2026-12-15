@@ -1,0 +1,24 @@
+
+/* DELETING ALL THE TABLES */
+
+-- BRONGE LAYER
+DROP TABLE IF EXISTS ecommerce_project.bronze.brz_brands;
+DROP TABLE IF EXISTS ecommerce_project.bronze.brz_calendar;
+DROP TABLE IF EXISTS ecommerce_project.bronze.brz_category;
+DROP TABLE IF EXISTS ecommerce_project.bronze.brz_customers;
+DROP TABLE IF EXISTS ecommerce_project.bronze.brz_order_items;
+DROP TABLE IF EXISTS ecommerce_project.bronze.brz_products;
+
+-- SILVER LAYER
+DROP TABLE IF EXISTS ecommerce_project.silver.slv_brands;
+DROP TABLE IF EXISTS ecommerce_project.silver.slv_calendar;
+DROP TABLE IF EXISTS ecommerce_project.silver.slv_category;
+DROP TABLE IF EXISTS ecommerce_project.silver.slv_customers;
+DROP TABLE IF EXISTS ecommerce_project.silver.slv_order_items;
+DROP TABLE IF EXISTS ecommerce_project.silver.slv_products;
+
+-- GOLD LAYER
+DROP TABLE IF EXISTS ecommerce_project.gold.gld_dim_customers;
+DROP TABLE IF EXISTS ecommerce_project.gold.gld_dim_date;
+DROP TABLE IF EXISTS ecommerce_project.gold.gld_dim_products;
+DROP TABLE IF EXISTS ecommerce_project.gold.gld_fact_order_items;
